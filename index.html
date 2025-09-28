@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Modern Slider with Swipe</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="slider">
+    <div class="slides">
+      <div class="slide">
+        <picture>
+          <source srcset="images/img1.avif" type="image/avif">
+          <source srcset="images/img1.webp" type="image/webp">
+          <img src="images/img1.png" alt="Snowy winter landscape" class="slide-img">
+        </picture>
+        <div class="description">
+          <h4>Winter Magic</h4>
+          <p>Where cold feels warm</p>
+        </div>
+      </div>
+      <div class="slide">
+        <picture>
+          <source srcset="images/img2.avif" type="image/avif">
+          <source srcset="images/img2.webp" type="image/webp">
+          <img src="images/img2.png" alt="Futuristic digital technology" class="slide-img">
+        </picture>
+        <div class="description">
+          <h4>Digital Evolution</h4>
+          <p>Smarter . Faster . Yours</p>
+        </div>
+      </div>
+      <div class="slide">
+        <picture>
+          <source srcset="images/img3.avif" type="image/avif">
+          <source srcset="images/img3.webp" type="image/webp">
+          <img src="images/img3.png" alt="Global connection" class="slide-img">
+        </picture>
+        <div class="description">
+          <h4>Global Impact</h4>
+          <p>Connected without limits</p>
+        </div>
+      </div>
+      <div class="slide">
+        <picture>
+          <source srcset="images/img4.avif" type="image/avif">
+          <source srcset="images/img4.webp" type="image/webp">
+          <img src="images/img4.png" alt="Advanced space technologies" class="slide-img">
+        </picture>
+        <div class="description">
+          <h4>Future Technologies</h4>
+          <p>Tomorrow starts today</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="controls">
+      <button class="btn prev" aria-label="Previous slide">&#10094;</button>
+      <button class="btn next" aria-label="Next slide">&#10095;</button>
+    </div>
+    
+    <div class="indicators"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
